@@ -1,0 +1,39 @@
+parent:
+  enabled: true
+
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      cpu: 250m
+      memory: 384Mi
+
+  database:
+    persistence: false
+
+  alarms:
+    persistence: false
+
+replicaCount: 1
+
+deploymentStrategy:
+  type: Recreate
+
+sd:
+  child:
+    enabled: true
+    resources:
+      requests:
+        cpu: 25m
+        memory: 50Mi
+      limits:
+        cpu: 50m
+        memory: 100Mi
+
+ingress:
+  enabled: false
+
+k8sState:
+  persistence:
+    enabled: false

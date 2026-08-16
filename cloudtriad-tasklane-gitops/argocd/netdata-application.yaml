@@ -1,0 +1,36 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: tasklane-netdata
+  namespace: argocd
+
+spec:
+  project: default
+
+  sources:
+
+    # Netdata Helm chart
+    - repoURL: https://netdata.github.io/helmchart/
+      chart: netdata
+      targetRevision: 3.7.171
+
+      helm:
+        valueFiles:
+          - $values/monitoring/netdata-values.yaml
+
+    # Our GitOps repository containing the values file
+    - repoURL: <repo-url>
+      targetRevision: main
+      ref: values
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: monitoring
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+
+    syncOptions:
+      - CreateNamespace=true
