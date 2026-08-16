@@ -7,8 +7,7 @@ React (Vite)  →  Flask REST API  →  PostgreSQL
 ```
 
 This README only covers running the app locally. Docker, Kubernetes, EKS,
-GitOps, CI/CD, and monitoring are intentionally **not** included here — that's
-the next stage you'll build yourself on top of this.
+GitOps, CI/CD, and monitoring are intentionally **not** included here 
 
 ---
 
@@ -267,6 +266,4 @@ database/
 
 ---
 
-That's the whole application — everything above `React → Flask → PostgreSQL`
-(Docker, Compose, Kubernetes, EKS, GitOps, CI/CD, monitoring) is intentionally
-left for you to build next.
+
