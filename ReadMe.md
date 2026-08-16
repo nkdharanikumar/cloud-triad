@@ -146,55 +146,6 @@ GitHub Actions
 
 ---
 
-# 📁 Repository Structure
-
-I combined the application and GitOps work into one portfolio repository while keeping the responsibilities separate:
-
-```text
-cloud-triad-3-tier/
-│
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-│
-├── application/
-│   ├── frontend/
-│   │   ├── Dockerfile
-│   │   └── ...
-│   │
-│   └── backend/
-│       ├── Dockerfile
-│       ├── requirements.txt
-│       ├── .env.example
-│       └── ...
-│
-├── gitops/
-│   ├── apps/
-│   │   └── tasklane/
-│   │       ├── backend-deployment.yaml
-│   │       ├── backend-service.yaml
-│   │       ├── frontend-deployment.yaml
-│   │       ├── frontend-service.yaml
-│   │       └── ...
-│   │
-│   ├── argocd/
-│   │   └── ...
-│   │
-│   └── monitoring/
-│       ├── netdata-values.yaml
-│       └── ...
-│
-├── docs/
-│   ├── architecture.png
-│   └── screenshots/
-│
-└── README.md
-```
-
-> The exact filenames can differ. The important design is that application source/CI and Kubernetes desired state/GitOps configuration remain clearly separated.
-
----
-
 # 🚀 Rebuild Cloud Triad From Scratch
 
 This is the order I recommend following if I rebuild the project.
