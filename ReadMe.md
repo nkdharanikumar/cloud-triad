@@ -84,15 +84,15 @@ GitOps Repository
 Argo CD
    │
    ▼
-┌─────────────────────────────── AMAZON EKS ───────────────────────────────┐
+┌─────────────────────────────── AMAZON EKS ──────────────────────────────┐
 │                                                                         │
-│     ┌───────────────────┐          ┌───────────────────┐               │
-│     │ React Frontend    │          │ Flask Backend     │               │
-│     │ Deployment/Service│ ───────► │ Deployment/Service│               │
-│     └───────────────────┘          └─────────┬─────────┘               │
-│                                              │                         │
+│     ┌───────────────────┐          ┌───────────────────┐                │
+│     │ React Frontend    │          │ Flask Backend     │                │
+│     │ Deployment/Service│ ───────► │ Deployment/Service│                │
+│     └───────────────────┘          └─────────┬─────────┘                │
+│                                              │                          │
 │                                              │ PostgreSQL               │
-│                                              ▼                         │
+│                                              ▼                          │
 │                                      ┌─────────────────┐                │
 │                                      │ Amazon RDS      │                │
 │                                      │ PostgreSQL      │                │
